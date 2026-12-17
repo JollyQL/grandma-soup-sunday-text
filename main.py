@@ -4,6 +4,8 @@ One grandma text: an engagement, a church group, and soup on Sunday.
 """
 import os
 
+# 116 characters, one line, soup included.
+
 LINE = "Your cousin got engaged, dear. No pressure — I only told my church group you're 'focusing on yourself.' Soup Sunday?"
 
 
