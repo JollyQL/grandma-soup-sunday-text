@@ -1,4 +1,7 @@
-"""Write the entry line to /output/entry.txt."""
+"""Write the entry line to /output/entry.txt.
+
+One grandma text: an engagement, a church group, and soup on Sunday.
+"""
 import os
 
 LINE = "Your cousin got engaged, dear. No pressure — I only told my church group you're 'focusing on yourself.' Soup Sunday?"
